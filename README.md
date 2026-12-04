@@ -13,3 +13,11 @@
 - Multiplayer mods + Chroma , Noodle - those are the ones I did this whole project for
 - Optional - I recommend you to just give ai list of these and ask for descriptions, then pick whatever you fancy
 3. Enjoy the game, if anything breaks you can always just redownload the game for a fresh vanilla version
+
+
+
+-------------
+
+Versioned repositories for multiplayer mods in case you wanna build it for yourself (contain 1.46 in branch):
+- https://github.com/f5ks/BeatTogether.Quest.1.45.3
+- https://github.com/f5ks/MultiplayerCore.Quest.1.45.3
