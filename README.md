@@ -4,7 +4,7 @@
 - Build by AI with minimal guidance - *I m already coding at work, don't need second job to play the game.* - Used Codex, Claude for multiplayer related, Gemini did the rest
 - For most mods there are just dependency updates and tweaks to match game engine changes
 - Multiplayer mods were biggest issue because the engine parts were reworked, mods seem stable but there still could be some bugs to iron out
-- Tested on Quest 3 with version 1.46.0_34060
+- Tested on Quest 3 with version 1.46.0_34060 and previously on 1.45.3
 
 #### Instalation
 1. Install mod loader: Use dev version of mbf to make your quest game to be moddable https://mbf.bsquest.xyz/?dev=true (This will just install mod loader into bs, no mods are added automagically because 1.46 is new)
